@@ -1,0 +1,10 @@
+{
+  "name": "tms-rpa",
+  "version-string": "1.0.0",
+  "license": "GPL-3.0-only",
+  "dependencies": [
+    "commonlibsse-ng"
+  ],
+  "description": "TMS Runtime Procedural Animation"
+}
+

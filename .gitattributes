@@ -1,0 +1,4 @@
+/ports/commonlibsse-ng/** -text
+/src/SKSEMenuFramework.h -text
+/licenses/** -text
+/sources/lock.json -text
